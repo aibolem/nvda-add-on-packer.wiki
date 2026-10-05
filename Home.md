@@ -1,6 +1,6 @@
-Welcome to the nvda-add-on-packer wiki!
+[Welcome to the nvda-add-on-packer wiki!](https://github.com/aibolem/nvda-add-on-packer/wiki/Home/)
 
-
+# NVDA Plugins link
 
 # NVDA Plugins Utility Manual
 
