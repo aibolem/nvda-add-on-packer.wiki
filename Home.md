@@ -1,6 +1,6 @@
 [Welcome to the nvda-add-on-packer wiki!](https://github.com/aibolem/nvda-add-on-packer/wiki/Home/)
 
-# NVDA Plugins link
+# [NVDA Plugins link on RHVoice footer](https://github.com/aibolem/rhvoice/wiki):  https://github.com/aibolem/rhvoice/wiki
 
 # NVDA Plugins Utility Manual
 
