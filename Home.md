@@ -2,6 +2,8 @@
 
 # [NVDA Plugins link on RHVoice footer](https://github.com/aibolem/rhvoice/wiki):  https://github.com/aibolem/rhvoice/wiki
 
+## Other voices: https://mytts.forum2x2.ru/f10-Русские-голоса
+
 # NVDA Plugins Utility Manual
 
 This plugin aims to be a utility package for both installed and uninstalled plugins.
